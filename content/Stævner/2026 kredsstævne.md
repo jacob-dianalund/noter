@@ -32,6 +32,8 @@ Ved at stole på Jehova kan vi få den fred der er beskrevet i [Jer. 17:7-8](jwl
 > Velsignet er den mand der stoler på Jehova, som har fuld tillid til Jehova. Han skal blive som et træ der er plantet ved vand, som sender sine rødder ud mod vandløbet. Han mærker det ikke når heden kommer, men han vil altid have grønne blade. I et år med tørke bekymrer han sig ikke og holder heller ikke op med at bære frugt.
 
 #### Kvinden fra Shunem
+
+[2. Kor. 4:9-10](jwlibrary:///finder?bible=47004009-47004010) 
 #### Daniel, Hananja, Mishael og Azarja
 ### 11.15 Hjælp andre til at stole på den levende og sande Gud
 
