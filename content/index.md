@@ -9,10 +9,13 @@ Du har fundet vej til Jacobs noter. Brug menuen eller kortet for at navigere run
 - [[Kronologi]]
 
 ## Planlagt
-
-
+- Harmagedon
+	- [[Enkeltpersoner]]
+- Den nye verden
+	- [[Sprog]]
 ## Færdige
-- [[2026 kredsstævne]]
+- Stævner:
+	- [[2026 kredsstævne]]
 ## Kontakt
 
 jacob punktum dianalund at gmail punktum com
