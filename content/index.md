@@ -15,6 +15,7 @@ Du har fundet vej til Jacobs noter. Brug menuen eller kortet for at navigere run
 	- [[Sprog]]
 - Skaberværket
 	- https://www.dr.dk/nyheder/viden/rumteleskop-leder-efter-universets-store-mysterier-nasa-deler-nye-billeder
+- [[fristelser]]
 ## Færdige
 - Stævner:
 	- [[2026 kredsstævne]]
